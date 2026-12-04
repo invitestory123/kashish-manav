@@ -1,5 +1,37 @@
 /* Customizations for Manav & Kashish (Groom Side Invite, Wardrobe Guide & Elders Closing) */
 
+/* Keep the KM wax-seal envelope crisp before and during playback, then darken smoothly for title contrast */
+.hero .hero-video,
+.hero.is-open .hero-video {
+  object-position: center center;
+}
+
+.hero.is-closed .hero-veil {
+  background: linear-gradient(
+    to bottom,
+    rgba(40, 22, 13, 0.04) 0%,
+    rgba(40, 22, 13, 0.02) 55%,
+    rgba(40, 22, 13, 0.56) 100%
+  );
+  transition: background 0.8s ease, opacity 0.8s ease;
+}
+
+.hero.is-open .hero-veil {
+  background: linear-gradient(
+    to bottom,
+    rgba(40, 22, 13, 0.45) 0%,
+    rgba(40, 22, 13, 0.65) 28%,
+    rgba(40, 22, 13, 0.72) 58%,
+    rgba(40, 22, 13, 0.58) 100%
+  );
+  opacity: 0;
+  transition: opacity 0.8s ease;
+}
+
+.hero.is-open.v5-title-ready .hero-veil {
+  opacity: 1;
+}
+
 .hero-blessing {
   margin: 0 auto 10px;
   font-family: var(--font-display);
