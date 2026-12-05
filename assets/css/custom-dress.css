@@ -1,9 +1,44 @@
 /* Customizations for Manav & Kashish (Groom Side Invite, Wardrobe Guide & Elders Closing) */
 
-/* Keep the KM wax-seal envelope crisp before and during playback, then darken smoothly for title contrast */
+/* Keep the KM wax-seal envelope for the intro, then crossfade into the previous courtyard first-page background */
+.hero {
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+.hero-courtyard-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: url("../images/hero-courtyard-bg.webp") center center / cover no-repeat;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.9s ease;
+}
+
+.hero.is-open.v5-title-ready .hero-courtyard-bg {
+  opacity: 1;
+}
+
 .hero .hero-video,
 .hero.is-open .hero-video {
+  z-index: 1;
   object-position: center center;
+  opacity: 1;
+  transition: opacity 1.1s ease;
+}
+
+.hero.is-open.v5-title-ready .hero-video {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.hero .hero-veil {
+  z-index: 2;
+}
+
+.hero .hero-content {
+  z-index: 3;
 }
 
 .hero.is-closed .hero-veil {
@@ -19,17 +54,22 @@
 .hero.is-open .hero-veil {
   background: linear-gradient(
     to bottom,
-    rgba(40, 22, 13, 0.45) 0%,
-    rgba(40, 22, 13, 0.65) 28%,
-    rgba(40, 22, 13, 0.72) 58%,
-    rgba(40, 22, 13, 0.58) 100%
+    rgba(53, 31, 18, 0.25) 0%,
+    rgba(53, 31, 18, 0.57) 22%,
+    rgba(53, 31, 18, 0.66) 57%,
+    rgba(53, 31, 18, 0.52) 83%,
+    rgba(53, 31, 18, 0.4) 100%
   );
   opacity: 0;
-  transition: opacity 0.8s ease;
+  transition: opacity 0.9s ease;
 }
 
 .hero.is-open.v5-title-ready .hero-veil {
   opacity: 1;
+}
+
+.hero + .floral-divider {
+  display: none;
 }
 
 .hero-blessing {
