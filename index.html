@@ -281,26 +281,7 @@
             <p data-bind="dressCode.description"></p>
           </div>
 
-          <div class="wardrobe-layout">
-            <figure class="wardrobe-figure reveal">
-              <button
-                id="wardrobePreviewBtn"
-                class="wardrobe-preview-btn"
-                type="button"
-                aria-label="Open Kashish & Manav Wedding Wardrobe Guide in full view"
-              >
-                <img
-                  id="wardrobeGuideImg"
-                  src="assets/images/wardrobe-guide.jpg"
-                  alt="Kashish & Manav Wedding Wardrobe Guide showing dress codes for Shaam Shandaar, Sippin' & Trippin, The Pastel Affair, and Taaron ki Chhaon Mein"
-                  loading="lazy"
-                />
-                <span class="wardrobe-zoom-pill">Tap to view full guide</span>
-              </button>
-            </figure>
-
-            <div id="wardrobeGrid" class="wardrobe-grid"></div>
-          </div>
+          <div id="wardrobeGrid" class="wardrobe-grid reveal"></div>
 
           <div id="dressPalette" class="palette reveal" aria-label="Suggested colour palette"></div>
         </div>
@@ -362,30 +343,6 @@
         </div>
       </footer>
     </main>
-
-    <div
-      id="wardrobeLightbox"
-      class="wardrobe-lightbox"
-      role="dialog"
-      aria-modal="true"
-      aria-label="Kashish & Manav Wedding Wardrobe Guide"
-      hidden
-    >
-      <div class="wardrobe-lightbox-inner">
-        <button
-          id="wardrobeLightboxClose"
-          class="wardrobe-lightbox-close"
-          type="button"
-          aria-label="Close wardrobe guide preview"
-        >
-          ×
-        </button>
-        <img
-          src="assets/images/wardrobe-guide.jpg"
-          alt="Kashish & Manav Wedding Wardrobe Guide"
-        />
-      </div>
-    </div>
 
     <footer
       class="collection-signature collection-signature--wide"

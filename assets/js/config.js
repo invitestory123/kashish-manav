@@ -52,7 +52,6 @@ window.INVITATION_CONFIG = {
     "introVideo": "./assets/video/opening-v3.mp4",
     "introPoster": "./assets/images/opening-poster-v3.webp",
     "music": "./media/music-placeholder.mp3",
-    "wardrobeGuide": "./assets/images/wardrobe-guide.jpg",
     "gallery": [
       {
         "src": "./media/gallery/01-v2.webp",
@@ -132,6 +131,7 @@ window.INVITATION_CONFIG = {
         "dateLabel": "28th February, 2027",
         "events": [
           {
+            "icon": "cocktail",
             "title": "Shaam Shandaar",
             "subtitle": "Engagement & Cocktail",
             "code": "Glitz & Glam",
@@ -139,6 +139,7 @@ window.INVITATION_CONFIG = {
             "colors": ["#D9B99B", "#6B1020", "#1B2B4B", "#1F1F24"]
           },
           {
+            "icon": "afterparty",
             "title": "Sippin' & Trippin",
             "subtitle": "After Party",
             "code": "Oversized & Cool",
@@ -151,6 +152,7 @@ window.INVITATION_CONFIG = {
         "dateLabel": "1st March, 2027",
         "events": [
           {
+            "icon": "pastel",
             "title": "The Pastel Affair",
             "subtitle": "Haldi Carnival",
             "code": "Pastel & Floral",
@@ -158,6 +160,7 @@ window.INVITATION_CONFIG = {
             "colors": ["#F3D878", "#C5A9D6", "#F3E5D8", "#9CB086"]
           },
           {
+            "icon": "ethnic",
             "title": "Taaron ki Chhaon Mein",
             "subtitle": "Wedding",
             "code": "The Ethnic Edit",

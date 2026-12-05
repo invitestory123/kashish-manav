@@ -21,6 +21,17 @@
       '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 36h24"/><path d="M15 36v-3a9 9 0 0 1 18 0v3"/><path d="M24 11v6"/><path d="M17 14l3 4"/><path d="M31 14l-3 4"/><circle cx="24" cy="23" r="6"/><circle cx="24" cy="23" r="2"/></svg>'
   };
 
+  const WARDROBE_ICONS = {
+    cocktail:
+      '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 13h24L24 27z"/><path d="M24 27v11"/><path d="M17 38h14"/><path d="M33 9l2-3M37 13l3-1"/></svg>',
+    afterparty:
+      '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M17 12l7 3 7-3 7 6-4 6-3-2v15H17V22l-3 2-4-6z"/><path d="M21 13a3 3 0 0 0 6 0"/></svg>',
+    pastel:
+      '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="3.5"/><path d="M24 11c3 4 3 7 0 9.5-3-2.5-3-5.5 0-9.5z"/><path d="M24 37c3-4 3-7 0-9.5-3 2.5-3 5.5 0 9.5z"/><path d="M11 24c4-3 7-3 9.5 0-2.5 3-5.5 3-9.5 0z"/><path d="M37 24c-4-3-7-3-9.5 0 2.5 3 5.5 3 9.5 0z"/><path d="M15 15c4 1 6 3 6.5 6.5C18 21 16 19 15 15z"/><path d="M33 33c-4-1-6-3-6.5-6.5 3.5.5 5.5 2.5 6.5 6.5z"/><path d="M33 15c-1 4-3 6-6.5 6.5.5-3.5 2.5-5.5 6.5-6.5z"/><path d="M15 33c1-4 3-6 6.5-6.5-.5 3.5-2.5 5.5-6.5 6.5z"/></svg>',
+    ethnic:
+      '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M26 11a11 11 0 1 0 11 15 8.5 8.5 0 0 1-11-15z"/><path d="M32 13v4M30 15h4"/><path d="M14 36h20"/></svg>'
+  };
+
   const CAL_ICON_SVG =
     '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="1.5"/><path d="M8 2v4M16 2v4M3 10h18"/></svg>';
 
@@ -92,11 +103,6 @@
     const audio = qs('#backgroundMusic');
     if (audio && config.media?.music) {
       audio.src = config.media.music;
-    }
-
-    const wardrobeImg = qs('#wardrobeGuideImg');
-    if (wardrobeImg && config.media?.wardrobeGuide) {
-      wardrobeImg.src = config.media.wardrobeGuide;
     }
 
     if (config.site?.title) {
@@ -504,6 +510,14 @@
           const card = document.createElement('article');
           card.className = 'wardrobe-card reveal';
 
+          if (ev.icon && WARDROBE_ICONS[ev.icon]) {
+            const iconWrap = document.createElement('span');
+            iconWrap.className = 'wardrobe-icon';
+            iconWrap.setAttribute('aria-hidden', 'true');
+            iconWrap.innerHTML = WARDROBE_ICONS[ev.icon];
+            card.appendChild(iconWrap);
+          }
+
           const title = document.createElement('h4');
           title.className = 'wardrobe-event-title';
           title.textContent = ev.title;
@@ -547,30 +561,6 @@
 
         group.appendChild(grid);
         wardrobeRoot.appendChild(group);
-      });
-    }
-
-    const previewBtn = qs('#wardrobePreviewBtn');
-    const lightbox = qs('#wardrobeLightbox');
-    const closeBtn = qs('#wardrobeLightboxClose');
-    if (previewBtn && lightbox) {
-      const openBox = () => {
-        lightbox.hidden = false;
-        document.body.style.overflow = 'hidden';
-        if (closeBtn) closeBtn.focus();
-      };
-      const closeBox = () => {
-        lightbox.hidden = true;
-        document.body.style.overflow = '';
-        previewBtn.focus();
-      };
-      previewBtn.addEventListener('click', openBox);
-      if (closeBtn) closeBtn.addEventListener('click', closeBox);
-      lightbox.addEventListener('click', (e) => {
-        if (e.target === lightbox) closeBox();
-      });
-      document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape' && !lightbox.hidden) closeBox();
       });
     }
   }
