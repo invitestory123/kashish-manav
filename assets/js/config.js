@@ -43,6 +43,7 @@ window.INVITATION_CONFIG = {
   "wedding": {
     "isoDate": "2027-02-28T12:00:00+05:30",
     "date": "28th Feb & 1st March",
+    "year": "2027",
     "timezone": "IST",
     "calendarEvent": "Manav & Kashish Wedding"
   },
@@ -72,37 +73,44 @@ window.INVITATION_CONFIG = {
     {
       "day": "Day 1 · 28th February, 2027",
       "time": "12:00 Noon onwards",
-      "title": "Guest Arrival & Lunch"
+      "title": "Guest Arrival & Lunch",
+      "note": "Warm welcomes & celebratory afternoon lunch"
     },
     {
       "day": "Day 1 · 28th February, 2027",
       "time": "5:00 PM onwards",
-      "title": "Shaam Shandaar (Engagement), followed by Sangeet & Cocktail"
+      "title": "Shaam Shandaar (Engagement), followed by Sangeet & Cocktail",
+      "note": "Followed by Sippin' & Trippin' After Party"
     },
     {
       "day": "Day 2 · 1st March, 2027",
       "time": "10:30 AM onwards",
-      "title": "The Pastel Affair (Haldi Carnival)"
+      "title": "The Pastel Affair (Haldi Carnival)",
+      "note": "Sun-kissed morning festivities"
     },
     {
       "day": "Day 2 · 1st March, 2027",
       "time": "5:30 PM onwards",
-      "title": "Sehrabandi & Baraat"
+      "title": "Sehrabandi & Baraat",
+      "note": "Groom's royal procession"
     },
     {
       "day": "Day 2 · 1st March, 2027",
       "time": "8:30 PM",
-      "title": "Varmala"
+      "title": "Varmala",
+      "note": "Exchange of floral garlands under the evening sky"
     },
     {
       "day": "Day 2 · 1st March, 2027",
       "time": "Taaron ki Chhaon mai",
-      "title": "Pheras & Doli"
+      "title": "Pheras & Doli",
+      "note": "Sacred vows beneath a canopy of stars"
     },
     {
       "day": "Day 3 · 2nd March, 2027",
       "time": "11:00 AM",
-      "title": "Breakfast & Checkout"
+      "title": "Breakfast & Checkout",
+      "note": "Morning brunch & fond farewells"
     }
   ],
   "dressCode": {

@@ -27,9 +27,9 @@
     <link rel="stylesheet" href="assets/css/v4-polish.css?v=4.2" />
     <link rel="stylesheet" href="assets/css/v5-playback.css?v=5.1" />
     <link rel="stylesheet" href="assets/css/collection-branding.css?v=1" />
-    <link rel="stylesheet" href="assets/css/custom-dress.css?v=3" />
+    <link rel="stylesheet" href="assets/css/custom-dress.css?v=4" />
 
-    <script src="assets/js/config.js?v=2" defer></script>
+    <script src="assets/js/config.js?v=3" defer></script>
     <script src="assets/js/app.js?v=2" defer></script>
     <script src="assets/js/v3-motion.js?v=3.4" defer></script>
     <script src="assets/js/v5-playback.js?v=5.3" defer></script>
@@ -149,6 +149,7 @@
               <div class="date-reveal" aria-live="polite">
                 <span class="date-kicker">You're Invited!</span>
                 <strong class="date-main" data-bind="wedding.date"></strong>
+                <span class="date-day" data-bind="wedding.year"></span>
               </div>
 
               <canvas
@@ -268,7 +269,6 @@
       <section id="dress-code" class="dress-section section-pad">
         <div class="section-shell dress-shell">
           <div class="dress-copy reveal">
-            <span class="eyebrow">Dress Code · As they invite</span>
             <h2 data-bind="dressCode.title"></h2>
             <p data-bind="dressCode.description"></p>
           </div>

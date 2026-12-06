@@ -182,7 +182,7 @@
 #programTimeline h3,
 .timeline h3 {
   font-style: italic;
-  margin-bottom: 0;
+  margin-bottom: 0.35rem;
 }
 
 .timeline-day {
