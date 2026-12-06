@@ -79,8 +79,8 @@ window.INVITATION_CONFIG = {
     {
       "day": "Day 1 · 28th February, 2027",
       "time": "5:00 PM onwards",
-      "title": "Shaam Shandaar (Engagement), followed by Sangeet & Cocktail",
-      "note": "Followed by Sippin' & Trippin' After Party"
+      "title": "Shaam Shandaar (Engagement)",
+      "note": "Followed by Sangeet & Cocktail"
     },
     {
       "day": "Day 2 · 1st March, 2027",

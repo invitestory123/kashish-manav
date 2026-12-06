@@ -86,10 +86,10 @@
   font-family: var(--font-display);
   font-size: clamp(0.95rem, 2.5vw, 1.15rem);
   font-style: italic;
-  font-weight: 400;
+  font-weight: 700;
   letter-spacing: 0.04em;
   color: #f6e7cb;
-  opacity: 0.95;
+  opacity: 0.98;
 }
 
 .hero-welcome {
