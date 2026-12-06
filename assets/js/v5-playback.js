@@ -4,13 +4,20 @@
   const video = document.querySelector('#introVideo');
   if (!hero || !video) return;
   let ready = hero.classList.contains('v5-title-ready');
+  let bgStarted = hero.classList.contains('v5-bg-transition');
   let started = false;
   let fallback = null;
   let lastTime = video.currentTime || 0;
   const open = () => hero.classList.contains('is-open');
+  const startBgTransition = () => {
+    if (bgStarted || !open()) return;
+    bgStarted = true;
+    hero.classList.add('v5-bg-transition');
+  };
   const reveal = reason => {
     if (ready || !open()) return;
     ready = true;
+    startBgTransition();
     clearTimeout(fallback);
     hero.dataset.v5TitleReason = reason;
     hero.classList.add('v5-title-ready');
@@ -28,6 +35,9 @@
     if (!open() || ready) return;
     if (video.error) return reveal('media-error');
     const duration = video.duration;
+    if (Number.isFinite(duration) && duration > 1.5 && video.currentTime >= duration - 1.1) {
+      startBgTransition();
+    }
     if (video.ended || (Number.isFinite(duration) && duration > 0 && video.currentTime >= duration - .08)) {
       reveal('media-complete');
       return;
