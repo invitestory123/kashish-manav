@@ -23,7 +23,7 @@ window.INVITATION_CONFIG = {
     "invitation": "",
     "heroClosing": "As they begin their forever in\nlaughter and love",
     "welcomeTitle": "A Beautiful Beginning",
-    "welcomeBody": "With hearts full of gratitude and the divine blessings of the Almighty, Manju & Amitabh Talwar warmly invite you to join our families as we celebrate the union of Manav & Kashish. Your presence and blessings will make our joy complete.",
+    "welcomeBody": "Introduced by fate, brought together by our families, and choosing love in our own little way.\nAs we begin our forever, we invite those closest to our hearts\nto join us for a night of love, laughter and magic,\nbeneath a sky full of stars.",
     "gifts": "Your love, blessings, and good wishes are the greatest gifts we could ever ask for. Your presence alone is a treasure.",
     "closing": "We can't wait to celebrate with you.",
     "dua": "Two hearts, one beautiful journey.",
@@ -41,12 +41,10 @@ window.INVITATION_CONFIG = {
     ]
   },
   "wedding": {
-    "isoDate": "2027-03-01T20:30:00+05:30",
-    "date": "March 1, 2027",
-    "day": "Monday",
-    "time": "8:30 PM",
+    "isoDate": "2027-02-28T12:00:00+05:30",
+    "date": "28th Feb & 1st March",
     "timezone": "IST",
-    "calendarEvent": "Varmala & Wedding"
+    "calendarEvent": "Manav & Kashish Wedding"
   },
   "media": {
     "introVideo": "./assets/video/opening-v3.mp4",
@@ -55,18 +53,18 @@ window.INVITATION_CONFIG = {
     "gallery": [
       {
         "src": "./media/gallery/01-v2.webp",
-        "alt": "Champagne and ivory wedding setting in a candlelit sandstone courtyard",
-        "caption": "Where dreams come to life"
+        "alt": "Fairfield by Marriott Goa Benaulim Resort & Spa entrance",
+        "caption": "Fairfield by Marriott Benaulim Goa"
       },
       {
         "src": "./media/gallery/02-v2.webp",
-        "alt": "Bridal jewelry and details",
-        "caption": "Every detail tells a story"
+        "alt": "Outdoor swimming pool and courtyard at Fairfield by Marriott Goa Benaulim",
+        "caption": "Sun-kissed poolside serenity"
       },
       {
         "src": "./media/gallery/03-v2.webp",
-        "alt": "Elegant wedding dinner table setting",
-        "caption": "A feast shared with love"
+        "alt": "Green celebration lawns at Fairfield by Marriott Goa Benaulim",
+        "caption": "Beneath the Goan sky"
       }
     ]
   },
@@ -74,49 +72,42 @@ window.INVITATION_CONFIG = {
     {
       "day": "Day 1 · 28th February, 2027",
       "time": "12:00 Noon onwards",
-      "title": "Guest Arrival & Lunch",
-      "note": "Warm welcomes & celebratory afternoon lunch"
+      "title": "Guest Arrival & Lunch"
     },
     {
       "day": "Day 1 · 28th February, 2027",
       "time": "5:00 PM onwards",
-      "title": "Shaam Shandaar (Engagement), followed by Sangeet & Cocktail",
-      "note": "Glitz & Glam · Followed by Sippin' & Trippin' After Party"
+      "title": "Shaam Shandaar (Engagement), followed by Sangeet & Cocktail"
     },
     {
       "day": "Day 2 · 1st March, 2027",
       "time": "10:30 AM onwards",
-      "title": "The Pastel Affair (Haldi Carnival)",
-      "note": "Pastel & Floral · Sun-kissed morning festivities"
+      "title": "The Pastel Affair (Haldi Carnival)"
     },
     {
       "day": "Day 2 · 1st March, 2027",
       "time": "5:30 PM onwards",
-      "title": "Sehrabandi & Baraat",
-      "note": "The Ethnic Edit · Groom's royal procession"
+      "title": "Sehrabandi & Baraat"
     },
     {
       "day": "Day 2 · 1st March, 2027",
       "time": "8:30 PM",
-      "title": "Varmala",
-      "note": "Exchange of floral garlands under the evening sky"
+      "title": "Varmala"
     },
     {
       "day": "Day 2 · 1st March, 2027",
       "time": "Taaron ki Chhaon mai",
-      "title": "Pheras & Doli",
-      "note": "Sacred vows beneath a canopy of stars"
+      "title": "Pheras & Doli"
     },
     {
       "day": "Day 3 · 2nd March, 2027",
       "time": "11:00 AM",
-      "title": "Breakfast & Checkout",
-      "note": "Morning brunch & fond farewells"
+      "title": "Breakfast & Checkout"
     }
   ],
   "dressCode": {
     "title": "Wedding Wardrobe Guide",
-    "description": "Kashish & Manav invite you to dress the part across every celebration — from candlelit glamour and carefree after-party cool to sun-drenched pastels and timeless ethnic elegance.",
+    "description": "Dress the part across every celebration — from candlelit glamour and carefree after-party cool to sun-drenched pastels and timeless ethnic elegance.",
     "swatches": [
       "#D9B99B",
       "#6B1020",
@@ -171,116 +162,6 @@ window.INVITATION_CONFIG = {
       }
     ]
   },
-  "preWeddingEvents": [
-    {
-      "name": "Guest Arrival & Lunch",
-      "icon": "mehndi",
-      "start": "2027-02-28T12:00:00+05:30",
-      "end": "2027-02-28T15:30:00+05:30",
-      "date": "28th February, 2027 · Day 1",
-      "time": "12:00 Noon onwards",
-      "location": "Manav & Kashish Wedding Celebrations",
-      "theme": {
-        "bg": "linear-gradient(145deg, #EFE8DC, #EAE2D5, #E5DCCD)",
-        "text": "#5A4035",
-        "meta": "#95613C",
-        "accent": "#5A4035",
-        "border": "#CDAF78",
-        "onAccent": "#F7EFE2",
-        "button": "#5A4035"
-      }
-    },
-    {
-      "name": "Shaam Shandaar & Sangeet",
-      "icon": "rings",
-      "start": "2027-02-28T17:00:00+05:30",
-      "end": "2027-02-28T23:55:00+05:30",
-      "date": "28th February, 2027 · Day 1",
-      "time": "5:00 PM onwards",
-      "location": "Engagement, Sangeet & Cocktail · Followed by Sippin' & Trippin' After Party",
-      "theme": {
-        "bg": "linear-gradient(145deg, #EFE8DC, #EAE2D5, #E5DCCD)",
-        "text": "#5A4035",
-        "meta": "#95613C",
-        "accent": "#5A4035",
-        "border": "#CDAF78",
-        "onAccent": "#F7EFE2",
-        "button": "#5A4035"
-      }
-    },
-    {
-      "name": "The Pastel Affair",
-      "icon": "mehndi",
-      "start": "2027-03-01T10:30:00+05:30",
-      "end": "2027-03-01T14:30:00+05:30",
-      "date": "1st March, 2027 · Day 2",
-      "time": "10:30 AM onwards",
-      "location": "Haldi Carnival · Dress Code: Pastel & Floral",
-      "theme": {
-        "bg": "linear-gradient(145deg, #EFE8DC, #EAE2D5, #E5DCCD)",
-        "text": "#5A4035",
-        "meta": "#95613C",
-        "accent": "#5A4035",
-        "border": "#CDAF78",
-        "onAccent": "#F7EFE2",
-        "button": "#5A4035"
-      }
-    },
-    {
-      "name": "Sehrabandi & Baraat",
-      "icon": "barat",
-      "start": "2027-03-01T17:30:00+05:30",
-      "end": "2027-03-01T20:30:00+05:30",
-      "date": "1st March, 2027 · Day 2",
-      "time": "5:30 PM onwards",
-      "location": "Dress Code: The Ethnic Edit",
-      "theme": {
-        "bg": "linear-gradient(145deg, #EFE8DC, #EAE2D5, #E5DCCD)",
-        "text": "#5A4035",
-        "meta": "#95613C",
-        "accent": "#5A4035",
-        "border": "#CDAF78",
-        "onAccent": "#F7EFE2",
-        "button": "#5A4035"
-      }
-    },
-    {
-      "name": "Varmala, Pheras & Doli",
-      "icon": "rings",
-      "start": "2027-03-01T20:30:00+05:30",
-      "end": "2027-03-02T03:00:00+05:30",
-      "date": "1st March, 2027 · Day 2",
-      "time": "Varmala 8:30 PM · Pheras: Taaron ki Chhaon mai",
-      "location": "Dress Code: The Ethnic Edit",
-      "theme": {
-        "bg": "linear-gradient(145deg, #EFE8DC, #EAE2D5, #E5DCCD)",
-        "text": "#5A4035",
-        "meta": "#95613C",
-        "accent": "#5A4035",
-        "border": "#CDAF78",
-        "onAccent": "#F7EFE2",
-        "button": "#5A4035"
-      }
-    },
-    {
-      "name": "Breakfast & Checkout",
-      "icon": "valima",
-      "start": "2027-03-02T11:00:00+05:30",
-      "end": "2027-03-02T13:00:00+05:30",
-      "date": "2nd March, 2027 · Day 3",
-      "time": "11:00 AM",
-      "location": "Fond farewells & safe travels",
-      "theme": {
-        "bg": "linear-gradient(145deg, #EFE8DC, #EAE2D5, #E5DCCD)",
-        "text": "#5A4035",
-        "meta": "#95613C",
-        "accent": "#5A4035",
-        "border": "#CDAF78",
-        "onAccent": "#F7EFE2",
-        "button": "#5A4035"
-      }
-    }
-  ],
   "theme": {
     "ivory": "#F7EFE2",
     "plum": "#5A4035",

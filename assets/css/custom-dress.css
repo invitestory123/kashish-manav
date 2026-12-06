@@ -105,8 +105,13 @@
   margin: 4px auto;
 }
 
+.couple-names h1 {
+  margin: 0;
+  line-height: 0.92;
+}
+
 .couple-names small {
-  margin-top: 6px;
+  margin-top: 8px;
   font-size: clamp(0.88rem, 2.2vw, 1rem);
   color: #f3e6d0;
   opacity: 0.92;
@@ -114,6 +119,7 @@
 
 .name-ampersand {
   font-size: clamp(1.8rem, 4vw, 2.2rem);
+  line-height: 1;
 }
 
 .hero-closing {
@@ -125,13 +131,58 @@
 
 @media (max-width: 699px) {
   .couple-names {
-    gap: 10px;
+    gap: 14px;
+  }
+
+  /* Equalize optical spacing above and below "with" in Allura (Manav has no descenders; Kashish has tall K/h ascenders) */
+  #groomName {
+    line-height: 0.84;
+    margin-bottom: -0.06em;
+  }
+
+  #brideName {
+    line-height: 0.94;
+    margin-top: 0.04em;
   }
 }
 
-/* Program timeline day labels */
+/* Welcome paragraph formatting */
+.welcome-copy p {
+  white-space: pre-line;
+  max-width: 540px;
+}
+
+/* Scratch date card (both dates, no day/time) */
+.date-main {
+  font-size: clamp(1.05rem, 3.8vw, 2.05rem);
+  white-space: normal;
+  text-wrap: balance;
+  line-height: 1.15;
+}
+
+/* Venue gallery section */
+.amber-editorial-section .section-heading h2 {
+  max-width: 18ch;
+  margin-inline: auto;
+  font-size: clamp(2.15rem, 5.5vw, 3.6rem);
+  line-height: 1.12;
+  text-wrap: balance;
+}
+
+.amber-editorial-slide img,
+.amber-editorial-slide:nth-child(2) img {
+  object-position: center center;
+}
+
+/* Program timeline day labels & italic event headings */
 .timeline {
   max-width: 680px;
+}
+
+#programTimeline h3,
+.timeline h3 {
+  font-style: italic;
+  margin-bottom: 0;
 }
 
 .timeline-day {

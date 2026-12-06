@@ -848,10 +848,10 @@
     });
 
     const mainWeddingEvent = {
-      name: config.wedding?.calendarEvent || 'Wedding Ceremony',
-      start: config.wedding?.isoDate || '2027-03-01T20:30:00+05:30',
-      end: '2027-03-02T03:00:00+05:30',
-      location: 'Manav & Kashish Wedding Celebrations'
+      name: config.wedding?.calendarEvent || 'Manav & Kashish Wedding',
+      start: config.wedding?.isoDate || '2027-02-28T12:00:00+05:30',
+      end: '2027-03-02T11:00:00+05:30',
+      location: 'Fairfield by Marriott Benaulim Goa'
     };
 
     const saveDateBtn = qs('#saveDateBtn');
