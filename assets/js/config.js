@@ -1,7 +1,7 @@
 window.INVITATION_CONFIG = {
   "site": {
-    "title": "Manav & Kashish — Wedding Invitation · Sunehri",
-    "description": "With the divine blessings of the Almighty, Manju & Amitabh Talwar request the honour of your gracious presence & blessings on the wedding of their beloved son Manav with Kashish."
+    "title": "Kashish & Manav — Wedding Invitation · Sunehri",
+    "description": "Mrs Swaran Chadha and Late Shree Balkrishan Chadha request the pleasure of your company on the wonderful auspicious occasion on the wedding of their beloved granddaughter Kashish with Manav."
   },
   "couple": {
     "groomInitial": "M",
@@ -9,17 +9,17 @@ window.INVITATION_CONFIG = {
     "groom": {
       "name": "Manav",
       "relation": "",
-      "parents": ""
+      "parents": "(S/o Manju & Amitabh Talwar)"
     },
     "bride": {
       "name": "Kashish",
       "relation": "",
-      "parents": "(D/o. Samta & Naresh Chadha)"
+      "parents": "(D/o Samta & Naresh Chadha)"
     }
   },
   "copy": {
     "blessing": "With the divine blessings of the Almighty",
-    "welcomeLine": "Manju & Amitabh Talwar\nrequest the honour of your gracious presence & blessings\non the auspicious occasion of the wedding of their beloved son",
+    "welcomeLine": "Mrs Swaran Chadha and Late Shree Balkrishan Chadha\nRequest the pleasure of your company on the wonderful auspicious occasion\non the wedding of their beloved granddaughter",
     "invitation": "",
     "heroClosing": "As they begin their forever in\nlaughter and love",
     "welcomeTitle": "A Beautiful Beginning",
@@ -30,22 +30,19 @@ window.INVITATION_CONFIG = {
     "duaTranslation": "May their life together be filled with laughter, kindness, and endless love."
   },
   "elders": {
-    "blessingHeading": "With the blessing of our elders,",
+    "blessingHeading": "With regards",
     "eldersNames": [
-      "Sharda & AK Talwar",
-      "Vijay & Naresh Batra"
+      "Chadha family & relatives"
     ],
-    "warmWishesHeading": "& warm wishes from",
-    "warmWishesNames": [
-      "Preeti, Anil & Rahul Sahni"
-    ]
+    "warmWishesHeading": "",
+    "warmWishesNames": []
   },
   "wedding": {
     "isoDate": "2027-02-28T12:00:00+05:30",
     "date": "28th Feb & 1st March",
     "year": "2027",
     "timezone": "IST",
-    "calendarEvent": "Manav & Kashish Wedding"
+    "calendarEvent": "Kashish & Manav Wedding"
   },
   "media": {
     "introVideo": "./assets/video/opening-v3.mp4",
@@ -90,9 +87,9 @@ window.INVITATION_CONFIG = {
     },
     {
       "day": "Day 2 · 1st March, 2027",
-      "time": "5:30 PM onwards",
-      "title": "Sehrabandi & Baraat",
-      "note": "Groom's royal procession"
+      "time": "7:30 PM",
+      "title": "Baraat Swagat",
+      "note": "Warm welcome to the groom's royal procession"
     },
     {
       "day": "Day 2 · 1st March, 2027",

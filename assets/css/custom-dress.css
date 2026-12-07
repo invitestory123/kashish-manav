@@ -1,4 +1,4 @@
-/* Customizations for Manav & Kashish (Groom Side Invite, Wardrobe Guide & Elders Closing) */
+/* Customizations for Kashish & Manav (Bride Side Invite, Wardrobe Guide & Elders Closing) */
 
 /* Keep the KM wax-seal envelope for the intro, then crossfade into the previous courtyard first-page background */
 .hero {
@@ -134,15 +134,9 @@
     gap: 14px;
   }
 
-  /* Equalize optical spacing above and below "with" in Allura (Manav has no descenders; Kashish has tall K/h ascenders) */
+  #brideName,
   #groomName {
-    line-height: 0.84;
-    margin-bottom: -0.06em;
-  }
-
-  #brideName {
-    line-height: 0.94;
-    margin-top: 0.04em;
+    line-height: 0.92;
   }
 }
 

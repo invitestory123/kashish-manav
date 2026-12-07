@@ -77,7 +77,7 @@
 
     const firstGroom = String(config.couple?.groom?.name || '').split(' ')[0];
     const firstBride = String(config.couple?.bride?.name || '').split(' ')[0];
-    const sigHtml = `${firstGroom}<span>&amp;</span>${firstBride}`;
+    const sigHtml = `${firstBride}<span>&amp;</span>${firstGroom}`;
 
     const welcomeSig = qs('#welcomeSignature');
     if (welcomeSig) welcomeSig.innerHTML = sigHtml;
@@ -568,7 +568,7 @@
   function coupleShortTitle() {
     const g = String(config.couple?.groom?.name || '').split(' ')[0];
     const b = String(config.couple?.bride?.name || '').split(' ')[0];
-    return `${g} & ${b}`;
+    return `${b} & ${g}`;
   }
 
   function toCalEvent(ev) {
@@ -646,7 +646,7 @@
     const lines = [
       'BEGIN:VCALENDAR',
       'VERSION:2.0',
-      'PRODID:-//Manav & Kashish//Wedding Invitation//EN',
+      'PRODID:-//Kashish & Manav//Wedding Invitation//EN',
       'CALSCALE:GREGORIAN',
       'METHOD:PUBLISH'
     ];
@@ -848,7 +848,7 @@
     });
 
     const mainWeddingEvent = {
-      name: config.wedding?.calendarEvent || 'Manav & Kashish Wedding',
+      name: config.wedding?.calendarEvent || 'Kashish & Manav Wedding',
       start: config.wedding?.isoDate || '2027-02-28T12:00:00+05:30',
       end: '2027-03-02T11:00:00+05:30',
       location: 'Fairfield by Marriott Benaulim Goa'
@@ -881,7 +881,7 @@
     if (addAllBtn) {
       addAllBtn.addEventListener('click', () => {
         const list = events.map(toCalEvent).filter(Boolean);
-        if (list.length) downloadIcs(list, 'manav-kashish-wedding-festivities.ics');
+        if (list.length) downloadIcs(list, 'kashish-manav-wedding-festivities.ics');
       });
     }
   }
@@ -919,7 +919,7 @@
       block.appendChild(p2);
     }
 
-    if (Array.isArray(elders.warmWishesNames)) {
+    if (Array.isArray(elders.warmWishesNames) && elders.warmWishesNames.length) {
       const list2 = document.createElement('div');
       list2.className = 'elders-names';
       elders.warmWishesNames.forEach((name) => {
