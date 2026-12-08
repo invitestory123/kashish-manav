@@ -38,7 +38,7 @@ window.INVITATION_CONFIG = {
     "warmWishesNames": []
   },
   "wedding": {
-    "isoDate": "2027-02-28T12:00:00+05:30",
+    "isoDate": "2027-02-28T13:00:00+05:30",
     "date": "28th Feb & 1st March",
     "year": "2027",
     "timezone": "IST",
@@ -69,7 +69,7 @@ window.INVITATION_CONFIG = {
   "program": [
     {
       "day": "Day 1 · 28th February, 2027",
-      "time": "12:00 Noon onwards",
+      "time": "1:00 PM onwards",
       "title": "Guest Arrival & Lunch",
       "note": "Warm welcomes & celebratory afternoon lunch"
     },

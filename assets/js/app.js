@@ -849,7 +849,7 @@
 
     const mainWeddingEvent = {
       name: config.wedding?.calendarEvent || 'Kashish & Manav Wedding',
-      start: config.wedding?.isoDate || '2027-02-28T12:00:00+05:30',
+      start: config.wedding?.isoDate || '2027-02-28T13:00:00+05:30',
       end: '2027-03-02T11:00:00+05:30',
       location: 'Fairfield by Marriott Benaulim Goa'
     };
